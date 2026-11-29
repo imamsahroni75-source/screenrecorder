@@ -1,0 +1,12 @@
+{
+  "name": "CineRecord Studio",
+  "description": "Professional screen recorder with webcam overlay, audio mixing, video editing, annotations, and AI script and summary generation.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
